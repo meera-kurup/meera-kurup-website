@@ -56,7 +56,7 @@ export default function Contact() {
       </div>
 
       <div className="max-w-5xl mx-auto mt-16 pt-8 border-t border-line text-center">
-        <p className="font-mono text-ink-soft text-sm">© 2026 Meera Kurup. All rights reserved.</p>
+        <p className="font-mono text-ink-soft text-sm">© {new Date().getFullYear()} Meera Kurup. All rights reserved.</p>
       </div>
     </section>
   )
