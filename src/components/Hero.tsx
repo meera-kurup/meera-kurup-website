@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { FileText, Linkedin } from 'lucide-react'
+import { Linkedin } from 'lucide-react'
 import { asset } from '../utils/asset'
 
 export default function Hero() {
@@ -29,15 +29,6 @@ export default function Hero() {
           </p>
 
           <div className="flex flex-wrap gap-3">
-            <a
-              href={asset('Meera_Kurup_Resume.pdf')}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-ink text-paper px-6 py-3 font-semibold text-sm hover:bg-accent-dark transition-colors duration-200"
-            >
-              <FileText size={16} />
-              Resume
-            </a>
             <a
               href="https://www.linkedin.com/in/meera-kurup/"
               target="_blank"
