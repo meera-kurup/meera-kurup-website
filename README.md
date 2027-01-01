@@ -1,6 +1,6 @@
 # meera-kurup.github.io/meera-kurup-website
 
-Personal portfolio site for Meera Kurup — PM II at Microsoft CoreAI.
+Personal portfolio site for Meera Kurup — PM II at Microsoft.
 
 Built with React 18, TypeScript, Vite, and Tailwind CSS.
 

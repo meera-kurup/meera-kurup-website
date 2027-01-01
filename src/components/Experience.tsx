@@ -3,8 +3,8 @@ import { CheckCircle2, Youtube } from 'lucide-react'
 import { asset } from '../utils/asset'
 
 const bullets = [
-  'Own enterprise networking and secure connectivity for Microsoft Foundry and AzureML, shipping features from ideation to GA across IP allowlisting, virtual network integration, private connectivity, and agent tooling.',
-  'Drive adoption of secure networking configurations across Foundry and AzureML workspaces, working closely with regulated enterprise customers to unblock deployment at scale.',
+  'Owned enterprise networking and secure connectivity for Microsoft Foundry and AzureML, shipping features from ideation to GA across IP allowlisting, virtual network integration, private connectivity, and agent tooling.',
+  'Drove adoption of secure networking configurations across Foundry and AzureML workspaces, working closely with regulated enterprise customers to unblock deployment at scale.',
   'Improved enterprise supportability by building documentation, templates, and setup flows that meaningfully reduced support ticket volume for networking and permissions issues.',
   'Built customer and field enablement assets (including Learn docs, infrastructure-as-code templates, architecture diagrams, and conference talks) to accelerate enterprise onboarding and self-service.',
 ]
@@ -18,7 +18,7 @@ export default function Experience() {
       <div className="max-w-5xl mx-auto pb-10 md:pb-14 border-b border-line">
         <div className="mb-10">
           <p className="font-mono text-ink-soft text-xs uppercase tracking-wide mb-2">
-            Where I am now
+            Where I've worked
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-ink">Work Experience</h2>
         </div>
@@ -39,7 +39,13 @@ export default function Experience() {
             <span className="font-bold text-ink text-sm">Microsoft</span>
           </div>
           <div>
+            <p className="text-lg font-bold text-ink mb-1">
+              Product Manager II, Identity and Network Access
+            </p>
+            <p className="font-mono text-ink-soft text-sm mb-8">Nov 2026 – Present</p>
+
             <p className="text-lg font-bold text-ink mb-1">Product Manager II, CoreAI</p>
+            <p className="font-mono text-ink-soft text-sm mb-1">Jul 2023 – Nov 2026</p>
             <p className="font-mono text-ink-soft text-sm mb-4">
               Microsoft Foundry · Enterprise Networking &amp; Security
             </p>

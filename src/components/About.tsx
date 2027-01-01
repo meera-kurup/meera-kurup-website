@@ -17,8 +17,9 @@ export default function About() {
           className="max-w-2xl mx-auto"
         >
           <p className="text-ink text-lg leading-relaxed mb-5">
-            I'm a Product Manager II at Microsoft on the CoreAI team. I own enterprise
-            networking and secure connectivity for{' '}
+            I'm a Product Manager II at Microsoft in the Identity and Network Access org.
+            Previously, I was on the CoreAI team, where I owned enterprise networking and
+            secure connectivity for{' '}
             <strong className="font-bold">Microsoft Foundry</strong>, shipping features
             that help regulated enterprises adopt AI at scale.
           </p>

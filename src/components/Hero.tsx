@@ -21,11 +21,11 @@ export default function Hero() {
             Kurup
           </h1>
           <p className="text-xl text-ink font-semibold mb-3">
-            Product Manager II · Microsoft CoreAI
+            Product Manager II · Microsoft
           </p>
           <p className="text-ink-soft text-base mb-8 max-w-md leading-relaxed">
-            Shipping enterprise networking and security infrastructure for Microsoft
-            Foundry, helping regulated enterprises adopt AI at scale.
+            Product manager with a background in enterprise networking, security, and AI
+            infrastructure.
           </p>
 
           <div className="flex flex-wrap gap-3">
